@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+	<head>
+
+		<title>
+			{% block title %}{% endblock %}
+		</title>
+
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+
+		<link rel="stylesheet" href="css/animate.css">
+		<link rel="stylesheet" href="css/bootstrap.min.css">
+		<link rel="stylesheet" href="css/styles.css">
+		<link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+		<link rel="icon" href="img/logo.png">
+		<link href="css/aos.css" rel="stylesheet"> {% block stylesheets %}{% endblock %}
+
+		</head>
+		<body>
+
+			{% include 'elements/navbar.html.twig' %}
+
+			{% block body %}{% endblock %}
+			
+			{% include 'elements/footer.html.twig' %}
+
+			{% block javascripts %}
+            {% block importmap %}{{ importmap('app') }}{% endblock %}
+				<script src="js/bootstrap.min.js"></script>
+				<script src="js/jquery.min.js"></script>
+				<script src="js/popper.js"></script>
+				<script src="js/onScrollNav.js"></script>
+				<script src="js/main.js"></script>
+				<script src="js/aos.js"></script>
+				<script src="js/timer.js"></script>
+				<script>
+					AOS.init();
+				</script>
+			{% endblock %}
+		</body>
+	</html>

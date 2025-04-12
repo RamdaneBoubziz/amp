@@ -1,0 +1,71 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}AMP | Contacts
+{% endblock %}
+
+{% block body %}
+	
+	<div class="pt-5 mt-5 pb-5">
+		{% for message in app.flashes('success') %}
+			<div class="container alert alert-success alert-dismissible fade show text-center mt-2">
+				{{ message }}
+			</div>
+		{% endfor %}
+
+		{% for message in app.flashes('danger') %}
+			<div class="container alert alert-danger alert-dismissible fade show text-center mt-2">
+				{{ message }}
+			</div>
+		{% endfor %}
+
+		<h1 class="animated fadeInDown pt-3 text-center red_amp fw-bold">
+			CONTACTEZ-NOUS !
+		</h1>
+		<p class="animated fadeInDown text-center pb-3 pt-2 red_amp ft_22">
+			<em>Besoin d’un rendez-vous ou de poser une question ? Nos équipes sont à votre disposition.</em>
+		</p>
+
+		<section class="container animated fadeInUp mb-2">
+			<div class="row">
+				<div class="offset-md-1">
+					<h2 class="ft_22 amp-gold fw-bold">
+						FORMULAIRE DE CONTACT :
+					</h2>
+					<p class="ft_18 common-amp-text-color">Remplissez le formulaire de contact ci-dessous pour nous contacter.</p>
+				</div>
+			</div>
+		</section>
+
+		<section class="container animated fadeIn delay-1s">
+			<div class="row">
+				<div class="offset-md-3 col-md-6">
+					<form action="{{ path('app_contacts') }}" method="post">
+						<div class="form-group col-md-12 mb-4">
+							<label for="inputState">Choisissez le cabinet AMP Conseils à contacter :</label>
+							<select id="inputState" name="ampMail" class="form-control" required autofocus>
+								<option value="Paris">AMP Conseils | Ile-de-France</option>
+								<option value="Marseille">AMP Conseils | Marseille</option>
+								<option value="Lille">AMP Conseils | Lille</option>
+								<option value="Toulon">AMP Conseils | Toulon</option>
+								<option value="Montpellier">AMP Conseils | Montpellier</option>	
+								<option value="Nîmes">AMP Conseils | Nîmes</option>
+								<option value="Avignon">AMP Conseils | Avignon</option>
+								<option value="Tourcoing">AMP Conseils | Tourcoing</option>
+							</select>
+						</div>
+						<input type="email" name="mail" class="form-control mb-4" id="exampleInputEmail1" aria-describedby="emailHelp" placeholder="Renseignez votre e-Mail" required>
+						<input type="text" name="nom" class="form-control mb-4" placeholder="Renseignez votre nom" id="inputDefault" required>
+						<input type="text" name="prenom" class="form-control mb-4" placeholder="Renseignez votre prénom" id="inputDefault" required>
+						<input type="text" name="adresse" class="form-control mb-4" placeholder="Renseignez votre adresse, exemple : 10 rue principale, 75000 Paris" id="inputDefault" required>
+						<input type="tel" name="tel" class="form-control mb-4" placeholder="Renseignez votre numéro de téléphone" id="inputDefault" pattern="[0-9]{2}[0-9]{2}[0-9]{2}[0-9]{2}[0-9]{2}" required>
+						<textarea type="textarea" name="message" class="form-control mb-4" placeholder="Ecrivez nous un message..." id="exampleFormControlTextarea1" rows="3"></textarea>
+						<button type="submit" class="btn btn-outline-dark col-12">Envoyer</button>
+					</form>
+				</div>
+			</div>
+		</section>
+	</div>
+
+	{% include 'elements/section_separator.html.twig' %}
+
+{% endblock %}

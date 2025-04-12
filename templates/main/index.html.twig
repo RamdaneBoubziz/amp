@@ -1,0 +1,269 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}AMP Conseils | Accueil{% endblock %}
+
+{% block body %}
+
+<div class="pt-5 mt-4">
+	<div class="pb-3">
+		<h1 class="animated fadeInDown pt-3 text-center red_amp fw-bold">
+			AMP CONSEILS
+		</h1>
+
+		<p class="animated fadeInDown text-center pb-3 red_amp ft_22">
+			<em>Cabinet d&rsquo;expertise comptable, présent à l'échelle nationale.</em>
+		</p>
+
+		<section class="row animated fadeInRight index-page-band">
+			<div class="col-12 col-lg-3">
+				<p class="text-center amp-gold ft_30 mt-1 mb-0">
+					<span class="timer4 fw-bold"></span>
+				</p>
+				<div class="text-center amp-gold ft_22">CABINETS</div>
+			</div>
+			<div class="col-12 col-lg-3">
+				<p class="text-center amp-gold ft_30 mt-1 mb-0">
+					<span class="timer3 fw-bold"></span>
+				</p>
+				<div class="text-center amp-gold ft_22">COLLABORATEURS</div>
+			</div>
+			<div class="col-12 col-lg-3">
+				<p class="text-center amp-gold ft_30 mt-1 mb-0">
+					<span class="timer2 fw-bold"></span>
+				</p>
+				<div class="text-center amp-gold ft_22">EXPERTS COMPTABLES</div>
+			</div>
+			<div class="col-12 col-lg-3">
+				<p class="text-center amp-gold ft_30 mt-1 mb-0">
+					<span class="timer fw-bold"></span>
+				</p>
+				<div class="text-center amp-gold ft_22" id="time">CLIENTS SATISFAITS</div>
+			</div>
+		</section>
+
+		<section class="container pt-4">
+			<div class="row">
+				<div class="col-xl-5 offset-1 col-11 offset-md-1 col-md-10 animated fadeInUp delay-1s">
+					<h2 class="pb-2 ft_22 amp-gold text-uppercase fw-bold">
+						Qui sommes-nous ?
+					</h2>
+
+					<p class="visually-hidden">
+						Découvrez AMP Conseils, un groupe d'experts-comptables reconnu en France pour son expertise, son accompagnement personnalisé et son réseau professionnel solide.
+					</p>
+
+					<h3 class="common-amp-text-color ft_17">
+						<strong><span class="red_amp">AMP CONSEILS</span> : Des cabinets à taille humaine</strong>
+					</h3>
+					<p class="common-amp-text-color ft_16">
+						Le groupe AMP Conseils, c'est 8 cabinets en France. L’écoute, la bienveillance et la qualité de service constituent la ligne directrice du groupe.
+					</p>
+
+					<h3 class="common-amp-text-color ft_17">
+						<strong><span class="red_amp">AMP CONSEILS</span> : Expérience et compétences</strong>
+					</h3>
+					<p class="common-amp-text-color ft_16">
+						Nos experts comptables assistent régulièrement à des congrès afin de parfaire leur formation et maîtriser l’évolution des textes législatifs.
+						Ils sont régulièrement soumis à des contrôles internes et des formations obligatoires réalisées annuellement.
+					</p>
+
+					<h3 class="common-amp-text-color ft_17">
+						<strong><span class="red_amp">AMP CONSEILS</span> : Un allié indispensable</strong>
+					</h3>
+					<p class="common-amp-text-color ft_16">
+						Nous intervenons à chaque étape de votre parcours. Que vous soyez créateur, en plein développement ou même en vitesse de croisière, nous sommes toujours à vos côtés.
+						Votre réussite sera aussi la nôtre !
+					</p>
+
+					<h3 class="common-amp-text-color ft_17">
+						<strong><span class="red_amp">AMP CONSEILS</span> : Un réseau de professionnels</strong>
+					</h3>
+					<p class="common-amp-text-color ft_16">
+						AMP conseils c’est aussi un large réseau de professionnels, composé d’experts, de banquiers, notaires, avocats et assureurs, permettant ainsi un soutien personnalisé.
+					</p>
+				</div>
+
+				<div class="offset-xl-0 col-xl-5 offset-1 col-10 offset-md-1 col-md-10 animated fadeInUp delay-2s pt-5 mt-3">
+					<iframe 
+						width="100%" 
+						height="315" 
+						src="https://www.youtube.com/embed/kke5TIgA0e0?playlist=kke5TIgA0e0&loop=1&autoplay=1&rel=0&mute=1" 
+						title="Présentation d'AMP Conseils - Experts Comptables" 
+						frameborder="0" 
+						allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+						loading="lazy"
+						allowfullscreen>
+					</iframe>
+
+					<span class="visually-hidden">
+						Cette vidéo présente AMP Conseils, son expertise comptable, son accompagnement des entreprises et son réseau de professionnels en France.
+					</span>
+
+					<div class="row pt-3">
+						<a type="button" href="{{ path('app_missions')}}" class="btn btn-dark btn-lg offset-xl-4 col-xl-4">
+							<span class="amp-gold">
+								Nos missions
+							</span>
+						</a>
+					</div>
+				</div>
+			</div>
+		</section> 
+		
+		{% include 'elements/section_separator.html.twig' %}
+
+		<section class="container pt-2">
+			<h2 class="amp-gold offset-1 text-uppercase ft_22 pb-2 fw-bold">
+				Quel que soit votre projet, nous sommes à vos côtés
+			</h2>
+			<p class="offset-1 ft_19 common-amp-text-color">
+				Nous répondons à toutes vos problématiques, pour tous les secteurs d’activités.
+			</p>
+			<div id="carouselExampleInterval" onload="screenWidth()" class="carousel slide pt-4 pb-4" data-bs-ride="carousel">
+				<div class="carousel-inner">
+					<div class="carousel-item active" data-bs-interval="2000">
+						<div class="d-block w-100 text-center common-amp-text-color ft_20">
+							<strong class="text-uppercase">Commerçants</strong>
+							<p>Superettes | E-commerçants | Secteur de l'habillement | ...</p>
+						</div>
+					</div>
+					<div class="carousel-item" data-bs-interval="2000">
+						<div class="d-block w-100 text-center common-amp-text-color ft_20">
+							<strong class="text-uppercase">Artisans</strong>
+							<p>Boulangers | Bouchers | Bâtiment | Coiffeurs | Restaurateurs | Garages automobiles | ...</p>
+						</div>
+					</div>
+					<div class="carousel-item" data-bs-interval="2000">
+						<div class="d-block w-100 text-center common-amp-text-color ft_20">
+							<strong class="text-uppercase">Professions libérales</strong>
+							<p>Médecins | Infirmiers | Kinésithérapeutes | Avocats | Architectes | ...</p>
+						</div>
+					</div>
+					<div class="carousel-item" data-bs-interval="2000">
+						<div class="d-block w-100 text-center common-amp-text-color ft_20">
+							<strong class="text-uppercase">Immobilier</strong>
+							<p>Agences immobilières | Promoteurs | Constructeurs | Marchands de bien | ...</p>
+						</div>
+					</div>
+					<div class="carousel-item" data-bs-interval="2000">
+						<div class="d-block w-100 text-center common-amp-text-color ft_20">
+							<strong class="text-uppercase">Nouveaux métiers</strong>
+							<p>Influenceurs | Youtubeurs | Streamers | ...</p>
+						</div>
+					</div>
+				</div>
+				<div id="arrows"></div>
+			</div>
+		</section>
+
+		{% include 'elements/section_separator.html.twig' %}
+
+		<section class="container pt-2 pb-3">
+			<div class="card index-page-values">
+				<h2 class="text-center pb-4 pt-4 text-uppercase ft_22 amp-gold fw-bold">
+					Les valeurs de nos cabinets
+				</h2>
+				<div class="row pb-4">
+					<div class="col-xl-3 col-md-3">
+						<div data-aos="zoom-in" data-aos-duration='800' data-aos-delay='0'>
+							<img 
+								class="offset-1 col-10 offset-sm-3 col-sm-6 offset-md-0 col-md-12 offset-lg-1 col-lg-10 rounded-15" 
+								src="../img/handshake.jpg" 
+								width="200" 
+								height="150" 
+								alt="Poignée de main"
+								loading="lazy"
+							>
+							<div class="text-center amp-gold ft_20 mt-2">
+								<span class="fw-bold">Engagement</span>
+							</div>
+						</div>
+					</div>
+					<div class="col-xl-3 col-md-3">
+						<div data-aos="zoom-in" data-aos-delay='250' data-aos-duration='800'>
+							<img 
+								class="offset-1 col-10 offset-sm-3 col-sm-6 offset-md-0 col-md-12 offset-lg-1 col-lg-10 rounded-15" 
+								src="../img/call.jpg" 
+								width="200" 
+								height="150" 
+								alt="Appel téléphonique"
+								loading="lazy"
+							>
+							<div class="text-center amp-gold ft_20 mt-2">
+								<span class="fw-bold">Disponibilité</span>
+							</div>
+						</div>
+					</div>
+					<div class="col-xl-3 col-md-3">
+						<div data-aos="zoom-in" data-aos-duration='800' data-aos-delay='500'>
+							<img 
+								class="offset-1 col-10 offset-sm-3 col-sm-6 offset-md-0 col-md-12 offset-lg-1 col-lg-10 rounded-15" 
+								src="../img/rigueur.jpg" 
+								width="200" 
+								height="150" 
+								alt="Calcul"
+								loading="lazy"
+							>
+							<div class="text-center amp-gold ft_20 mt-2">
+								<span class="fw-bold">Rigueur</span>
+							</div>
+						</div>
+					</div>
+					<div class="col-xl-3 col-md-3">
+						<div data-aos="zoom-in" data-aos-duration='800' data-aos-delay='750'>
+							<img 
+								class="offset-1 col-10 offset-sm-3 col-sm-6 offset-md-0 col-md-12 offset-lg-1 col-lg-10 rounded-15" 
+								src="../img/perf.jpg" 
+								width="200" 
+								height="150" 
+								alt="Analyse de graphiques"
+								loading="lazy"
+							>
+							<div class="text-center amp-gold ft_20 mt-2">
+								<span class="fw-bold">Performance</span>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		{% include 'elements/section_separator.html.twig' %}
+
+		<section class="container">
+			<div class="row">
+				<div class="offset-1">
+					<h2 class="text-uppercase ft_22 amp-gold fw-bold">
+						Nos cabinets près de chez vous
+					</h2>
+					<p class="col-xl-10 col-10 ft_19 common-amp-text-color">
+						<span class="fw-bold">8 cabinets en France</span><br>
+						Pour un suivi personnalisé, retrouvez le cabinet le plus proche de chez vous et contactez-nous.
+					</p>
+				</div>
+				<div class="offset-xl-2 col-xl-3 offset-md-1 col-md-5 offset-2 col-9 offset-sm-3 col-sm-6">
+					<ul class="listing-index">
+						<li><span class="fw-bold">AMP</span> Conseils | Paris</li>
+						<li><span class="fw-bold">AMP</span> Conseils | Marseille</li>
+						<li><span class="fw-bold">AMP</span> Conseils | Lille</li>
+						<li><span class="fw-bold">AMP</span> Conseils | Montpellier</li>
+					</ul>
+				</div>
+				<div class="offset-xl-2 col-xl-3 offset-md-1 col-md-5 offset-2 col-9 offset-sm-3 col-sm-6">
+					<ul class="listing-index">
+						<li><span class="fw-bold">AMP</span> Conseils | Nîmes</li>
+						<li><span class="fw-bold">AMP</span> Conseils | Toulon</li>
+						<li><span class="fw-bold">AMP</span> Conseils | Avignon</li>
+						<li><span class="fw-bold">AMP</span> Conseils | Tourcoing</li>
+					</ul>
+				</div>
+			</div>
+			<div class="text-center offset-md-4 col-12 col-md-4 pt-4">
+				<a type="button" href="{{ path('app_contacts')}}" class="btn btn-dark btn-lg">
+					<span class="amp-gold">Nous contacter</span>
+				</a>
+			</div>
+		</section>
+	</div>
+</div>
+{% endblock %}

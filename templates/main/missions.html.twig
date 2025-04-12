@@ -1,0 +1,179 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}AMP | Missions
+{% endblock %}
+
+{% block body %}
+	<div class="pt-5 mt-5">
+		<h1 class="animated fadeInDown text-center red_amp fw-bold">
+			DÉCOUVREZ NOS MISSIONS
+		</h1>
+		<p class="animated fadeInDown pt-3 text-center red_amp ft_22">
+			<em>« Respect du référentiel comptable, respect du code de déontologie. »</em>
+		</p>
+		<section class="container pt-3">
+			<div class="row">
+				<h2 class="text-uppercase h2_missions fw-bold">
+					Pour les créateurs d'entreprises
+				</h2>
+				
+				<div class="animated fadeInLeft offset-3 col-4 offset-sm-4 col-sm-4 offset-lg-5 col-lg-2 offset-xl-0 col-xl-1 pt-3">
+					<img class="rounded-15" width="180" height="120" src="../img/creation.png" alt="creation">
+				</div>
+				
+				<div class="animated fadeInRight col-12 col-xl-10 offset-xl-1 ft_17 common-amp-text-color">
+					<p>Nous sommes à votre écoute pour vous accompagner dans les diverses phases de votre projet.</p>
+					
+					<ul>
+						<li>Nous examinons ensemble la viabilité de votre projet avant de déterminer une stratégie et des prévisions d'activité.</li>
+						<li>Nous vous conseillons le statut juridique, fiscal et social le plus pertinent, ainsi que les modalités financières de lancement de l’activité.</li>
+						<li>Nous rédigeons les statuts et procédons à votre immatriculation auprès du Greffe du Tribunal de Commerce et de la Chambre des Métiers et de l'Artisanat (CMA).</li>
+						<li>Nous mettons en place l'organisation administrative et comptable.</li>
+					</ul>
+				</div>
+			</div>
+
+			{% include 'elements/section_separator.html.twig' %}
+
+			<div class="row">
+				<h2 class="text-uppercase h2_missions fw-bold">
+					La comptabilité
+				</h2>
+
+				<div class="offset-3 col-4 offset-sm-4 col-sm-4 offset-lg-5 col-lg-2 offset-xl-0 col-xl-1 pt-3" data-aos="slide-right" data-aos-duration='600'>
+					<img class="rounded-15" width="170" height="120" src="../img/accounts.png" alt="accounts">
+				</div>
+
+				<div class="col-12 col-xl-10 offset-xl-1 ft_17 common-amp-text-color" data-aos="slide-left" data-aos-duration='600'>
+					<p><strong>• La comptabilité en tant qu’obligation légale :</strong></p>
+					<p>AMP CONSEILS vous garantit de répondre à l’ensemble des obligations légales qui consistent à tenir une comptabilité selon les normes comptables et à déposer un bilan annuel à l’administration fiscale.</p>
+					<p><strong>• La comptabilité en tant qu’outil de gestion :</strong></p>
+					<p>AMP CONSEILS, expert-comptable, vous permet de suivre et d’analyser tous les éléments de la vie de votre entreprise et d’évaluer sa santé financière :</p>
+					<ul>
+						<li>Mise en place de tableaux de bord</li>
+						<li>Situations intermédiaires</li>
+						<li>Seuil de rentabilité</li>
+						<li>Prévisionnel</li>
+						<li>Etc…</li>
+					</ul>
+				</div>
+			</div>
+
+			{% include 'elements/section_separator.html.twig' %}
+
+			<div class="row">
+				<h2 class="text-uppercase h2_missions fw-bold">
+					LA GESTION SOCIALE
+				</h2>		
+
+				<div class="offset-3 col-4 offset-sm-4 col-sm-4 offset-lg-5 col-lg-2 offset-xl-0 col-xl-1 pt-3" data-aos="slide-right" data-aos-duration='600'>
+					<img class="rounded-15" width="180" height="120" src="../img/social.png" alt="social">
+				</div>
+				<div class="col-12 col-xl-10 offset-xl-1 ft_18 common-amp-text-color" data-aos="slide-left" data-aos-duration='600'>
+					<p>AMP CONSEILS, Expert-Comptable et spécialiste de la paie, est présent à chaque étape :</p>
+					<ul>
+						<li>Élaboration du contrat de travail</li>
+						<li>Traitement de la paie</li>
+						<li>Déclarations sociales</li>
+						<li>Calcul du solde de tout compte</li>
+						<li>Dossier de sortie du salarié (certificat de travail, reçu pour solde de tout compte, attestation pôle emploi)</li>
+					</ul>
+				</div>
+			</div>
+
+			{% include 'elements/section_separator.html.twig' %}
+
+			<div class="row">
+				<h2 class="text-uppercase h2_missions fw-bold">
+					Fiscalité
+				</h2>
+				<div class="offset-3 col-4 offset-sm-4 col-sm-4 offset-lg-5 col-lg-2 offset-xl-0 col-xl-1 pt-3" data-aos="slide-right" data-aos-duration='600'>
+					<img class="rounded-15" width="180" height="120" src="../img/tax.png" alt="tax">
+				</div>
+				<div class="col-12 col-xl-10 offset-xl-1 common-amp-text-color" data-aos="slide-left" data-aos-duration='600'>
+					<div class="row">
+						<p class="ft_18">AMP CONSEILS, expert-comptable et fiscaliste, prend en charge l’ensemble de vos démarches fiscales.</p>
+						<div class="col-md-6">
+							<p class="ft_17"><strong>Pour les entreprises :</strong></p>
+							<ul class="ft_16">
+								<li>Liasse fiscale</li>
+								<li>TVA / CVAE / CFE</li>
+								<li>Impôt sur les bénéfices (Sociétés / Revenu)</li>
+								<li>Déclaration de dividendes (Flat Tax)</li>
+								<li>Taxes sur les véhicules de société</li>
+								<li>Fiscalité immobilière</li>
+							</ul>
+						</div>
+						<div class="col-md-6">
+							<p class="ft_17"><strong>Pour les particuliers :</strong></p>
+							<ul class="ft_16">
+								<li>Impôt sur le revenu</li>
+								<li>Déclarations de revenus fonciers</li>
+								<li>Location de meublés (LMNP et LMP)</li>
+								<li>Déclarations de revenus de capitaux mobiliers (RCM)</li>
+								<li>Fiscalité du patrimoine (I.F.I.)</li>
+							</ul>
+						</div>
+					</div>
+				</div>
+			</div>
+			
+			{% include 'elements/section_separator.html.twig' %}
+
+			<div class="row">
+				<h2 class="text-uppercase h2_missions fw-bold">
+					ASSISTANCE JURIDIQUE
+				</h2>
+				<div class="offset-3 col-4 offset-sm-4 col-sm-4 offset-lg-5 col-lg-2 offset-xl-0 col-xl-1 pt-3" data-aos="slide-right" data-aos-duration='600'>
+					<img class="rounded-15" width="180" height="120" src="../img/law.png" alt="law">
+				</div>
+				<div class="col-12 col-xl-10 offset-xl-1 common-amp-text-color" data-aos="slide-left" data-aos-duration='600'>
+					<div class="row">
+					<p class="ft_18">
+						AMP CONSEILS, expert-comptable et spécialiste en droit des sociétés, vous assiste à chaque étape importante dans la vie de votre entreprise :
+					</p>
+						<div class="col-md-6">
+							<ul class="ft_16">
+								<li>Assemblée générale d’approbation des comptes annuels.</li>
+								<li>Dépôt des comptes annuels au RCS.</li>
+								<li>Changement de dirigeant.</li>
+								<li>Augmentation ou diminution du capital social.</li>
+								<li>Cession de parts sociales.</li>
+							</ul>
+						</div>
+						<div class="col-md-6">
+							<ul class="ft_16">
+								<li>Transformation / Apport de titres.</li>
+								<li>Transfert de siège social.</li>
+								<li>Modification de l’objet social.</li>
+								<li>Cession et transmission.</li>
+								<li>Cessation d’activité.</li>
+							</ul>
+						</div>
+					</div>
+				</div>
+			</div>
+			
+			{% include 'elements/section_separator.html.twig' %}
+
+			<div class="row">
+				<h2 class="text-uppercase h2_missions fw-bold">
+					Audit et commissariat aux comptes
+				</h2>
+				<div class="offset-3 col-4 offset-sm-4 col-sm-4 offset-lg-5 col-lg-2 offset-xl-0 col-xl-1 mt-2" 
+					 data-aos="slide-right" data-aos-duration='600'>
+					<img class="rounded-15" width="180" height="120" src="../img/tableau.png" alt="tableau">
+				</div>
+				<div class="col-12 col-xl-10 offset-xl-1 common-amp-text-color ft_18" data-aos="slide-left" data-aos-duration='600'>
+					<ul>
+						<li>Certification des comptes sociaux.</li>
+						<li>Audit contractuel.</li>
+						<li>Commissariat aux apports.</li>
+						<li>Commissariat à la transformation.</li>
+						<li>Audit d’acquisition, cession, évaluation d’entreprise.</li>
+					</ul>
+				</div>
+			</div>
+		</section>
+	</div>
+{% endblock %}

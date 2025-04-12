@@ -1,0 +1,77 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}AMP | Mentions légales
+{% endblock %}
+
+{% block body %}
+
+	<div class="pt-5 mt-5">
+
+	<h1 class="animated fadeInDown text-center red_amp pb-5"><strong>Mentions Légales</strong></h1>
+	
+	<section class="container">
+		<div class="row">
+			<div class="col-md-6">
+				<h2 class="animated fadeInDown red_amp pb-3 ft_22"><em>Identité du propriétaire du présent site</em></h2>
+
+				<p class="common-amp-text-color ft_17">• Raison social : AMP CONSEILS LILLE</p>
+				<p class="common-amp-text-color ft_17">• Forme juridique : Société par actions simplifiée</p>
+				<p class="common-amp-text-color ft_17">• Montant du capital social : 10 892,00 €</p>
+			</div>
+
+            <div class="col-md-6">
+				<h2 class="animated fadeInDown red_amp pb-3 ft_22"><em>Coordonnées du propriétaire du présent site</em></h2>
+
+				<p class="common-amp-text-color ft_17">• Adresse du siège social : 7 Rue Gustave Delory 59000 LILLE</p>
+				<p class="common-amp-text-color ft_17">• Adresse courriel : <a href="{{ path('app_contacts')}}">Nous contacter</a></p>
+				<p class="common-amp-text-color ft_17">• Numéro de téléphone : 03 20 40 20 43</p>
+			</div>
+		</div>
+	</section>
+
+	{% include 'elements/section_separator.html.twig' %}
+
+    <section class="container">
+		<div class="row">
+			<h2 class="animated fadeInDown red_amp text-center pb-3 pt-3 ft_22"><em>Mentions relatives à l'hébergement du présent site</em></h2>
+
+			<div class="col-md-6">
+				<p class="common-amp-text-color ft_17">• Nom de l'hébergeur : IONOS by 1&1</p>
+				<p class="common-amp-text-color ft_17">• Raison sociale : IONOS by 1&1</p>
+			</div>
+            <div class="col-md-6">
+				<p class="common-amp-text-color ft_17">• Adresse : Montabaur, Allemagne</p>
+				<p class="common-amp-text-color ft_17">• Numéro de téléphone : 0970 808 911</p>
+			</div>
+		</div>
+	</section>
+
+	{% include 'elements/section_separator.html.twig' %}
+
+    <section class="container">
+		<h2 class="animated fadeInDown red_amp text-center pb-3 pt-2 ft_22"><em>Utilisation des données personnelles de l'utilisateur du présent site</em></h2>
+
+		<p class="common-amp-text-color ft_17">• Toutes les données de l'utilisateur du présent site, 
+			collectées sur ce site seront utilisées uniquement aux fins de répondre au mieux aux besoins et aux demandes de l'utilisateur du présent site.
+			Aucune données renseignées par l'utilisateur du présent site ne sera communiquée à d'autres organismes que le cabinet d'expertise comptable AMP Conseils ainsi qu'a Google uniquement pour sa solution de sécurité reCaptcha V3.
+		</p>
+		<p class="common-amp-text-color ft_17">• Le consentement de l'utilisateur du présent site concernant les précedentes dispositions, 
+			sera réputé acquis au moment de la validation d'un des différents formulaires présent sur le site, contenant les informations personnelles de l'utilisateur du présent site.
+		</p>
+		<p class="common-amp-text-color ft_17">• Le cabinet d'expertise comptable AMP conseils est ainsi responsable du traitement des données renseignées sur le présent site par l'utilisateur du présent site, mis à part de tout traitement sur les données personnelles de l'utilisateur du présent site par Google.
+		</p>
+		<p class="common-amp-text-color ft_17">• L'utilisateur du présent site est quant à lui seul responsable de l'utilisation qu'il fait du présent site et autorise le cabinet d'expertise comptable AMP Conseils ainsi que Google pour sa solution de sécurité reCaptcha V3 à utiliser ses données personnelles pour répondre au mieux à ses besoins.
+		</p>
+		<p class="common-amp-text-color ft_17">• Vous pouvez joindre le cabinet d'expertise comptable AMP conseils qui gère ces données via la rubrique ci-dessus "Coordonnées du propriétaire du présent site".
+		</p>
+	</section>
+
+	{% include 'elements/section_separator.html.twig' %}
+
+    <section class="container">
+		<h2 class="animated fadeInDown red_amp text-center pb-3 pt-2 ft_22"><em>Utilisation de cookies ?</em></h2>
+
+		<p class="common-amp-text-color ft_17">• Aucun cookies n'est utilisé sur le présent site.</p>
+	</section>
+</div>
+{% endblock %}

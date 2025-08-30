@@ -46,13 +46,20 @@ class MainController extends AbstractController
     
             if (!empty($nom) && !empty($prenom) && !empty($mail) && !empty($mess) && !empty($ampMail) && !empty($tel) && !empty($adresse)) {
                 if (\filter_var($mail, FILTER_VALIDATE_EMAIL)) {
-    
                     $email = (new Email())
                         ->from('ampconseils.expertcomptable@gmail.com')
                         ->to('s.chetara@ampconseils.com')
                         ->subject("Expression de besoin de $nom $prenom via site web AMP Conseils")
-                        ->text("Nom : $nom\nPrénom : $prenom\nNuméro : $tel\nAdresse : $adresse\nE-mail : $mail\nCabinet souhaité : $ampMail\n\nMessage : $mess\n\nCabinet AMP Conseils");
-    
+                        ->html($this->renderView('main/email_contacts.html.twig', [
+                            'nom' => $nom,
+                            'prenom' => $prenom,
+                            'tel' => $tel,
+                            'adresse' => $adresse,
+                            'mail' => $mail,
+                            'ampMail' => $ampMail,
+                            'message' => $mess,
+                        ]));
+
                     try {
                         $mailer->send($email);
                         $this->addFlash('success', 'Nous avons bien reçu votre message, nos équipes vous répondront dans les plus brefs délais !');

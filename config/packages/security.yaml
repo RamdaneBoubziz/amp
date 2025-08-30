@@ -16,7 +16,7 @@ security:
         main:
             lazy: true
             provider: users_in_database
-            custom_authenticator: App\Security\UserAuthClassAuthenticator
+            #custom_authenticator: App\Security\UserAuthClassAuthenticator
             logout:
                 path: app_logout
 
